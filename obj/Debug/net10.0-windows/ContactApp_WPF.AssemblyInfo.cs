@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ContactApp_WPF")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ac35d0840625f4eba81501d95f7b609a4d8df551")]
 [assembly: System.Reflection.AssemblyProductAttribute("ContactApp_WPF")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ContactApp_WPF")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

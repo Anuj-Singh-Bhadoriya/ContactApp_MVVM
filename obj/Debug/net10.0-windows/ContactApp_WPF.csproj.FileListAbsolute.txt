@@ -41,3 +41,47 @@ D:\Anuj Projects\VS2026_Project\New folder1\ContactApp_WPF\obj\Debug\net10.0-win
 D:\Anuj Projects\VS2026_Project\New folder1\ContactApp_WPF\obj\Debug\net10.0-windows\ContactApp_WPF.genruntimeconfig.cache
 D:\Anuj Projects\VS2026_Project\New folder1\ContactApp_WPF\obj\Debug\net10.0-windows\ref\ContactApp_WPF.dll
 D:\Anuj Projects\VS2026_Project\New folder1\ContactApp_WPF\obj\Debug\net10.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\bin\Debug\net10.0-windows\ContactApp_WPF.exe
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\bin\Debug\net10.0-windows\ContactApp_WPF.deps.json
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\bin\Debug\net10.0-windows\ContactApp_WPF.runtimeconfig.json
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\bin\Debug\net10.0-windows\ContactApp_WPF.dll
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\bin\Debug\net10.0-windows\ContactApp_WPF.pdb
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\bin\Debug\net10.0-windows\Microsoft.Data.Sqlite.dll
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\bin\Debug\net10.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\bin\Debug\net10.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\bin\Debug\net10.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\bin\Debug\net10.0-windows\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\bin\Debug\net10.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.dll
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\bin\Debug\net10.0-windows\SQLitePCLRaw.core.dll
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\obj\Debug\net10.0-windows\ContactApp_WPF.csproj.AssemblyReference.cache
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\obj\Debug\net10.0-windows\MainWindow.g.cs
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\obj\Debug\net10.0-windows\NewContact.g.cs
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\obj\Debug\net10.0-windows\NewContactWindow.g.cs
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\obj\Debug\net10.0-windows\App.g.cs
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\obj\Debug\net10.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\obj\Debug\net10.0-windows\ContactApp_WPF_MarkupCompile.cache
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\obj\Debug\net10.0-windows\ContactApp_WPF_MarkupCompile.lref
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\obj\Debug\net10.0-windows\MainWindow.baml
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\obj\Debug\net10.0-windows\NewContact.baml
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\obj\Debug\net10.0-windows\NewContactWindow.baml
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\obj\Debug\net10.0-windows\ContactApp_WPF.g.resources
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\obj\Debug\net10.0-windows\ContactApp_WPF.GeneratedMSBuildEditorConfig.editorconfig
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\obj\Debug\net10.0-windows\ContactApp_WPF.AssemblyInfoInputs.cache
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\obj\Debug\net10.0-windows\ContactApp_WPF.AssemblyInfo.cs
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\obj\Debug\net10.0-windows\ContactApp_WPF.csproj.CoreCompileInputs.cache
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\obj\Debug\net10.0-windows\ContactApp_WPF.sourcelink.json
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\obj\Debug\net10.0-windows\ContactA.C6A1FC67.Up2Date
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\obj\Debug\net10.0-windows\ContactApp_WPF.dll
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\obj\Debug\net10.0-windows\refint\ContactApp_WPF.dll
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\obj\Debug\net10.0-windows\ContactApp_WPF.pdb
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\obj\Debug\net10.0-windows\ContactApp_WPF.genruntimeconfig.cache
+D:\Anuj Projects\VS2026_Project\WPF_Project\ContactApp_WPF\obj\Debug\net10.0-windows\ref\ContactApp_WPF.dll

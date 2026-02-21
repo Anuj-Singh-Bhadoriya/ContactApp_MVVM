@@ -5,6 +5,7 @@ using System.Text;
 using System.Windows;
 using System.Windows.Data;
 
+
 namespace ContactApp_WPF
 {
     public class NullToVisibilityConverter : IValueConverter

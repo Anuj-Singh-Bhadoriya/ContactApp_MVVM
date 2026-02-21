@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "gvwS5VGG1LI=",
+  "dgSpecHash": "8r89nW5u6yQ=",
   "success": true,
-  "projectFilePath": "D:\\Anuj Projects\\VS2026_Project\\New folder1\\ContactApp_WPF\\ContactApp_WPF.csproj",
+  "projectFilePath": "D:\\Anuj Projects\\VS2026_Project\\WPF_Project\\ContactApp_WPF\\ContactApp_WPF.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\asus\\.nuget\\packages\\microsoft.data.sqlite.core\\10.0.1\\microsoft.data.sqlite.core.10.0.1.nupkg.sha512",
     "C:\\Users\\asus\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.1\\microsoft.entityframeworkcore.10.0.1.nupkg.sha512",
