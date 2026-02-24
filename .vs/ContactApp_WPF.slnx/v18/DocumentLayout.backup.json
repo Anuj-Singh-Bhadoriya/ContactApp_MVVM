@@ -3,20 +3,32 @@
   "WorkspaceRootPath": "D:\\Anuj Projects\\VS2026_Project\\WPF_Project\\ContactApp_WPF\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|d:\\anuj projects\\vs2026_project\\wpf_project\\contactapp_wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|d:\\anuj projects\\vs2026_project\\wpf_project\\contactapp_wpf\\viewmodel\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|solutionrelative:viewmodel\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|d:\\anuj projects\\vs2026_project\\wpf_project\\contactapp_wpf\\viewmodel\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|solutionrelative:viewmodel\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|d:\\anuj projects\\vs2026_project\\wpf_project\\contactapp_wpf\\view\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|solutionrelative:view\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|d:\\anuj projects\\vs2026_project\\wpf_project\\contactapp_wpf\\view\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|solutionrelative:view\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|d:\\anuj projects\\vs2026_project\\wpf_project\\contactapp_wpf\\viewmodel\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|solutionrelative:viewmodel\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|d:\\anuj projects\\vs2026_project\\wpf_project\\contactapp_wpf\\nulltovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|solutionrelative:nulltovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|d:\\anuj projects\\vs2026_project\\wpf_project\\contactapp_wpf\\viewmodel\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|solutionrelative:viewmodel\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|d:\\anuj projects\\vs2026_project\\wpf_project\\contactapp_wpf\\newcontact.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|solutionrelative:newcontact.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|d:\\anuj projects\\vs2026_project\\wpf_project\\contactapp_wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|d:\\anuj projects\\vs2026_project\\wpf_project\\contactapp_wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -25,10 +37,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|d:\\anuj projects\\vs2026_project\\wpf_project\\contactapp_wpf\\newcontactwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|solutionrelative:newcontactwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|d:\\anuj projects\\vs2026_project\\wpf_project\\contactapp_wpf\\newcontact.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|solutionrelative:newcontact.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C8D3E2AE-656C-4A4E-65AC-F51A812C3FFD}|ContactApp_WPF.csproj|d:\\anuj projects\\vs2026_project\\wpf_project\\contactapp_wpf\\newcontact.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -42,50 +50,75 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "NullToVisibilityConverter.cs",
-              "DocumentMoniker": "D:\\Anuj Projects\\VS2026_Project\\WPF_Project\\ContactApp_WPF\\NullToVisibilityConverter.cs",
-              "RelativeDocumentMoniker": "NullToVisibilityConverter.cs",
-              "ToolTip": "D:\\Anuj Projects\\VS2026_Project\\WPF_Project\\ContactApp_WPF\\NullToVisibilityConverter.cs",
-              "RelativeToolTip": "NullToVisibilityConverter.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "D:\\Anuj Projects\\VS2026_Project\\WPF_Project\\ContactApp_WPF\\View\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "View\\LoginPage.xaml.cs",
+              "ToolTip": "D:\\Anuj Projects\\VS2026_Project\\WPF_Project\\ContactApp_WPF\\View\\LoginPage.xaml.cs",
+              "RelativeToolTip": "View\\LoginPage.xaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAywBkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-21T11:24:56.238Z",
+              "WhenOpened": "2026-02-22T18:28:51.188Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "D:\\Anuj Projects\\VS2026_Project\\WPF_Project\\ContactApp_WPF\\View\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "View\\LoginPage.xaml",
+              "ToolTip": "D:\\Anuj Projects\\VS2026_Project\\WPF_Project\\ContactApp_WPF\\View\\LoginPage.xaml",
+              "RelativeToolTip": "View\\LoginPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-22T11:07:50.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "D:\\Anuj Projects\\VS2026_Project\\WPF_Project\\ContactApp_WPF\\ViewModel\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModel\\LoginViewModel.cs",
+              "ToolTip": "D:\\Anuj Projects\\VS2026_Project\\WPF_Project\\ContactApp_WPF\\ViewModel\\LoginViewModel.cs",
+              "RelativeToolTip": "ViewModel\\LoginViewModel.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwCoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T18:00:40.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "RelayCommand.cs",
               "DocumentMoniker": "D:\\Anuj Projects\\VS2026_Project\\WPF_Project\\ContactApp_WPF\\ViewModel\\RelayCommand.cs",
               "RelativeDocumentMoniker": "ViewModel\\RelayCommand.cs",
               "ToolTip": "D:\\Anuj Projects\\VS2026_Project\\WPF_Project\\ContactApp_WPF\\ViewModel\\RelayCommand.cs",
               "RelativeToolTip": "ViewModel\\RelayCommand.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAxwBkAAAAxAAAAAAAAAA==",
+              "ViewState": "AgIAACAAAAAAAAAAAAAUwDEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-21T09:19:47.782Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "MainViewModel.cs",
               "DocumentMoniker": "D:\\Anuj Projects\\VS2026_Project\\WPF_Project\\ContactApp_WPF\\ViewModel\\MainViewModel.cs",
               "RelativeDocumentMoniker": "ViewModel\\MainViewModel.cs",
               "ToolTip": "D:\\Anuj Projects\\VS2026_Project\\WPF_Project\\ContactApp_WPF\\ViewModel\\MainViewModel.cs",
               "RelativeToolTip": "ViewModel\\MainViewModel.cs",
-              "ViewState": "AgIAADEAAAAAAAAAAADwv0IAAABxAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0AAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-21T08:49:13.008Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 5,
               "Title": "NewContact.xaml",
               "DocumentMoniker": "D:\\Anuj Projects\\VS2026_Project\\WPF_Project\\ContactApp_WPF\\NewContact.xaml",
               "RelativeDocumentMoniker": "NewContact.xaml",
@@ -96,19 +129,18 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 6,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "D:\\Anuj Projects\\VS2026_Project\\WPF_Project\\ContactApp_WPF\\MainWindow.xaml",
               "RelativeDocumentMoniker": "MainWindow.xaml",
-              "ToolTip": "D:\\Anuj Projects\\VS2026_Project\\WPF_Project\\ContactApp_WPF\\MainWindow.xaml*",
-              "RelativeToolTip": "MainWindow.xaml*",
+              "ToolTip": "D:\\Anuj Projects\\VS2026_Project\\WPF_Project\\ContactApp_WPF\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-12-29T15:36:46.261Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-29T15:36:46.261Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "D:\\Anuj Projects\\VS2026_Project\\WPF_Project\\ContactApp_WPF\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "MainWindow.xaml.cs",
@@ -116,12 +148,11 @@
               "RelativeToolTip": "MainWindow.xaml.cs",
               "ViewState": "AgIAABUAAAAAAAAAAAAQwB0AAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-29T15:36:41.176Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-29T15:36:41.176Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 8,
               "Title": "NewContactWindow.xaml",
               "DocumentMoniker": "D:\\Anuj Projects\\VS2026_Project\\WPF_Project\\ContactApp_WPF\\NewContactWindow.xaml",
               "RelativeDocumentMoniker": "NewContactWindow.xaml",
@@ -132,7 +163,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
               "Title": "NewContact.xaml.cs",
               "DocumentMoniker": "D:\\Anuj Projects\\VS2026_Project\\WPF_Project\\ContactApp_WPF\\NewContact.xaml.cs",
               "RelativeDocumentMoniker": "NewContact.xaml.cs",

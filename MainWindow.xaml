@@ -42,10 +42,19 @@
                     CornerRadius="10"
                     Background="White">
 
-                <StackPanel>
+                <Grid>
+
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <!-- Search -->
+                        <RowDefinition Height="Auto"/>
+                        <!-- Add Button -->
+                        <RowDefinition Height="*"/>
+                        <!-- ListBox (takes remaining space) -->
+                    </Grid.RowDefinitions>
 
                     <!-- SEARCH WITH PLACEHOLDER -->
-                    <Grid Margin="0,0,0,15">
+                    <Grid Margin="0,0,0,15" Grid.Row="0">
 
                         <!-- Real TextBox -->
                         <TextBox x:Name="SearchBox"
@@ -87,6 +96,7 @@
 
                     <!-- Add Button -->
                     <Button Content="Add Contact"
+                            Grid.Row="1"
             Height="40"
             Margin="0,0,0,15"
             Background="#2D89EF"
@@ -98,7 +108,10 @@
                     <!-- ListBox -->
                     <ListBox ItemsSource="{Binding ContactView}"
              SelectedItem="{Binding SelectedContact}"
-             BorderThickness="0">
+             BorderThickness="0"
+                             Grid.Row="2"
+                            
+                             >
 
                         <ListBox.ItemTemplate>
                             <DataTemplate>
@@ -115,7 +128,7 @@
 
                     </ListBox>
 
-                </StackPanel>
+                </Grid>
             </Border>
 
             <!-- RIGHT PANEL (DETAILS) -->

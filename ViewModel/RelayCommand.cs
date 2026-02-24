@@ -1,36 +1,62 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Security.RightsManagement;
-using System.Text;
 using System.Windows.Input;
 
-namespace ContactApp_WPF.ViewModel
+public class RelayCommand<T> : ICommand
 {
-    public class RelayCommand : ICommand
+    private readonly Action<T> _execute;
+    private readonly Predicate<T> _canExecute;
+
+    public RelayCommand(Action<T> execute, Predicate<T> canExecute = null)
     {
-        private readonly Action _execute;
-        private readonly Func<bool> _canexecute;
-        public RelayCommand(Action execute, Func<bool> canExecute = null) 
-        {
-            _canexecute = canExecute;
-            _execute = execute;
+        _execute = execute ?? throw new ArgumentNullException(nameof(execute));
+        _canExecute = canExecute;
+    }
 
-        }
-       
+    public bool CanExecute(object parameter)
+    {
+        if (_canExecute == null)
+            return true;
 
-         bool ICommand.CanExecute(object? parameter)
-        {
-           return _canexecute == null || _canexecute();
-        }
+        return _canExecute((T)parameter);
+    }
 
-         void ICommand.Execute(object? parameter)
-        {
-            _execute();
-        }
-        public event EventHandler CanExecuteChanged;
-        public void RaiseCanExecuteChanged()
-        {
-            CanExecuteChanged?.Invoke(this, EventArgs.Empty);
-        }
+    public void Execute(object parameter)
+    {
+        _execute((T)parameter);
+    }
+
+    public event EventHandler CanExecuteChanged
+    {
+        add { CommandManager.RequerySuggested += value; }
+        remove { CommandManager.RequerySuggested -= value; }
+    }
+
+    public void RaiseCanExecuteChanged()
+    {
+        CommandManager.InvalidateRequerySuggested();
+    }
+}
+
+public class RelayCommand : ICommand
+{
+    private readonly Action _execute;
+    private readonly Func<bool> _canExecute;
+
+    public RelayCommand(Action execute, Func<bool> canExecute = null)
+    {
+        _execute = execute;
+        _canExecute = canExecute;
+    }
+
+    public bool CanExecute(object parameter)
+        => _canExecute == null || _canExecute();
+
+    public void Execute(object parameter)
+        => _execute();
+
+    public event EventHandler CanExecuteChanged
+    {
+        add { CommandManager.RequerySuggested += value; }
+        remove { CommandManager.RequerySuggested -= value; }
     }
 }
